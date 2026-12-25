@@ -1,0 +1,5 @@
+# Ignorar arquivos de sistema e temporários
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
