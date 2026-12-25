@@ -15,16 +15,17 @@ Official repository by [**Digiark**](https://digiark.com.br) (by José Robson) f
 
 ## 📚 Content Index
 
-| # | Topic / Article | Video | Substack | Languages | Tags |
+| # | Topic / Article | Videos (PT-BR) | Original | Languages | Tags |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 001 | [Example: How to automate video summaries](./topics/001-exemplo-primeiro-video/README.en.md) | [Watch](#) | [Read](#) | [PT](./topics/001-exemplo-primeiro-video/README.md) · [EN](./topics/001-exemplo-primeiro-video/README.en.md) | `Automation`, `AI` |
+| 002 | [The Augmented Forest — Kent Beck](./topics/002-the-augmented-forest/README.en.md) | [Summary](https://www.youtube.com/watch?v=x5vUK9i_5EA) · [Extended](https://www.youtube.com/watch?v=LCAYJJW9qp8) | [GOTO](https://www.youtube.com/watch?v=NVkw-RFx2cc) | [PT](./topics/002-the-augmented-forest/README.md) · [EN](./topics/002-the-augmented-forest/README.en.md) | `Kent Beck`, `AI`, `Mental Health` |
+| 001 | [AI-Friendly Code — Adam Tornhill](./topics/001-ai-friendly-code/README.en.md) | [Summary](https://www.youtube.com/watch?v=tjSQhQAZC7w) · [Extended](https://www.youtube.com/watch?v=exbiy9gEGtQ) | [GOTO](https://youtu.be/ciRTdOIhNCc?is=doLO-U_7K_pIXiPD) | [PT](./topics/001-ai-friendly-code/README.md) · [EN](./topics/001-ai-friendly-code/README.en.md) | `Code Health`, `Agents`, `MCP` |
 
 ---
 
 ## 🗂️ How to navigate
 
 Each folder in [`topics/`](./topics) represents a video/article and contains:
-- `README.md`: Full article in **Portuguese** (TL;DR, key takeaways, prompts/code, and links).
+- `README.md`: Full article in **Portuguese** (TL;DR, key takeaways, practical highlights, and links).
 - `README.en.md`: Full version in **English**.
 - `assets/` *(optional)*: Diagrams, images, or supplementary materials.
 
