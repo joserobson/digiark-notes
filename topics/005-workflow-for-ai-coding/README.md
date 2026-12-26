@@ -22,13 +22,13 @@
 ## 📝 Artigo Completo
 
 ### 1. Duas Limitações Estruturais dos LLMs
-Matt Pocock inicia explicando a divisão entre zona inteligente e zona burra (~40% ou ~100 mil tokens, mesmo em janelas de 1M) e o efeito "Amnésia" (modelos não mantêm memória entre sessões limpas e retornam ao prompt de sistema). Por isso, ele mantém o prompt de sistema mínimo e limpa o contexto entre tarefas.
+Matt Pocock inicia explicando a divisão entre zona inteligente e [zona burra](../../concepts/dumb-zone/README.md) (~40% ou ~100 mil tokens, mesmo em janelas de 1M) e o efeito "Amnésia" (modelos não mantêm memória entre sessões limpas e retornam ao prompt de sistema). Por isso, ele mantém o prompt de sistema mínimo e limpa o contexto entre tarefas.
 
 ### 2. Da Demanda Real ao PRD via *Grill Me*
 Usando uma plataforma de cursos em TypeScript e um pedido da cliente Sarah Chen por gamificação, Matt critica gerar código direto de especificações ignorando o código-fonte. Ele invoca a skill **Grill Me**: um subagente mapeia o repositório sem poluir o contexto principal e o agente faz perguntas sequenciais com recomendações técnicas (ex.: evitar pontos por visualização de vídeo fácil de manipular, retroatividade e curva de níveis). Essa fase exige humano no loop. Ao final, gera-se um PRD com 18 histórias de usuário e critérios de teste.
 
 ### 3. Kanban Local e Fatias Verticais
-Ao quebrar o PRD em um quadro Kanban local com dependências, a IA tende a planejar em camadas horizontais. Matt corrige o agente exigindo **fatias verticais** (*balas traçantes*): a primeira tarefa já inclui mudança mínima no banco, serviço e exibição no painel do aluno, garantindo feedback imediato para delegar as próximas tarefas a agentes autônomos. Nas perguntas finais, ele reforça: entenda sua própria pilha de planejamento, lembre que bases ruins geram agentes ruins e mantenha tarefas de código perto de 100 mil tokens.
+Ao quebrar o PRD em um quadro Kanban local com dependências, a IA tende a planejar em camadas horizontais. Matt corrige o agente exigindo **[fatias verticais](../../concepts/vertical-slices/README.md)** (*balas traçantes*): a primeira tarefa já inclui mudança mínima no banco, serviço e exibição no painel do aluno, garantindo feedback imediato para delegar as próximas tarefas a agentes autônomos. Nas perguntas finais, ele reforça: entenda sua própria pilha de planejamento, lembre que bases ruins geram agentes ruins e mantenha tarefas de código perto de 100 mil tokens.
 
 ---
 

@@ -22,10 +22,10 @@
 ## 📝 Artigo Completo
 
 ### 1. Do Loop Vazio às Ferramentas Escaláveis
-Tejas Kumar (IBM, agente *Bob* e modelos *Granite*) parte de um loop de 10 linhas em TypeScript com a API Haiku da Anthropic. Separando o loop externo do *harness* do loop interno do agente, ele evolui para um array escalável de ferramentas (ler arquivos, listar diretórios, escrever arquivos e rodar bash) com nome, descrição e esquema de argumentos.
+Tejas Kumar (IBM, agente *Bob* e modelos *Granite*) parte de um loop de 10 linhas em TypeScript com a API Haiku da Anthropic. Separando o loop externo do *[harness](../../concepts/agent-harness/README.md)* do loop interno do agente, ele evolui para um array escalável de ferramentas (ler arquivos, listar diretórios, escrever arquivos e rodar bash) com nome, descrição e esquema de argumentos.
 
 ### 2. Guardrails e Controle de Contexto
-Ao demonstrar que um agente sem freios apaga todo o repositório se solicitado, Tejas adiciona um orçamento máximo (25 passos e 300k tokens) e portões de confirmação humana. Em seguida, cria um módulo de contexto com três proteções: truncamento de saídas grandes (como lockfiles), compactação automática aos 90k tokens (evitando o salto de 5x no preço acima de 100k) e cache efêmero de prompt, reduzindo o custo em 2–3x.
+Ao demonstrar que um agente sem freios apaga todo o repositório se solicitado, Tejas adiciona um orçamento máximo (25 passos e 300k tokens) e portões de confirmação humana. Em seguida, cria um módulo de [contexto](../../concepts/context-engineering/README.md) com três proteções: truncamento de saídas grandes (como lockfiles), compactação automática aos 90k tokens (evitando o salto de 5x no preço acima de 100k) e cache efêmero de prompt, reduzindo o custo em 2–3x.
 
 ### 3. Tarefas Longas em Fases e Execução Offline
 Em experimentos internos, uma tarefa de 120 passos em conversa única teve apenas **29% de sucesso**; dividida em 10 fases de 12 passos via `run_phase` (subagente com contexto limpo devolvendo apenas uma nota resumida), o sucesso saltou para **85%**. Por fim, Tejas desconecta a internet e roda exatamente o mesmo *harness* offline com o modelo Granite 4 da IBM via Ollama.

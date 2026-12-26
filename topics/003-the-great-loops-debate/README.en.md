@@ -22,14 +22,14 @@
 ## 📝 Full Article
 
 ### 1. Opening: Loops as New Architecture vs. Production Reality
-Moderated by Ally How (*Insecure Agents* / Keycard), the debate contrasted two views. Geoff Huntley shared he hasn't written code manually in 2.5 years, using bash loops (~$10.42/hour) to port entire codebases (Python/Go to TypeScript) and query Linear tickets, though he predicted many future talks on how loops fail. Ian Livingstone argued software has always been a feedback loop (CI, PRs, linters) and that API-focused software reduces subjectivity and becomes machine-verifiable.
+Moderated by Ally How (*Insecure Agents* / Keycard), the debate contrasted two views. Geoff Huntley shared he hasn't written code manually in 2.5 years, using [bash loops](../../concepts/ralph-loop/README.en.md) (~$10.42/hour) to port entire codebases (Python/Go to TypeScript) and query Linear tickets, though he predicted many future talks on how loops fail. Ian Livingstone argued software has always been a feedback loop (CI, PRs, linters) and that API-focused software reduces subjectivity and becomes machine-verifiable.
 
 On the other side, Dex Horthy compared the moment to early Kubernetes: deterministic control loops take years to mature, and reviewing a PR written in the dark is painful—review bots haven't solved that yet. Greg Pstrucha questioned architectural quality and monthly enterprise token budgets.
 
 ### 2. Security, the Dumb Zone, and Loop Anatomy
 Ian noted RL-trained models don't distinguish right from wrong, so safety must live in the surrounding environment—starting with removing secrets from the filesystem. Huntley explained engineers now encode domain rules into pre-commit hooks, static analyzers, and simulators to keep models ("like drunk operators") on the rails, avoiding lossy compaction and reading model cards carefully.
 
-Dex noted the "dumb zone" starts around 100k tokens (staying under 60k on hard problems) to prevent hacky test-forcing, and pointed out Huntley himself paused his autonomous *Loom* experiment for 6 months because current models can't sustain everything alone.
+Dex noted the "[dumb zone](../../concepts/dumb-zone/README.en.md)" starts around 100k tokens (staying under 60k on hard problems) to prevent hacky test-forcing, and pointed out Huntley himself paused his autonomous *Loom* experiment for 6 months because current models can't sustain everything alone.
 
 ### 3. Costs, Shared Memory, and the Future
 Greg observed loops fail loudly on the bill, but pay off in well-specified niches: PR security scans (~$5/PR), rewrites with strong test suites (like Bun in Rust), or throwaway prototypes. Ian acknowledged multi-agent shared memory access control remains unsolved. Closing, Dex advised small loops for 2–3x gains, while Ian reminded that legal accountability and Git attribution remain human.

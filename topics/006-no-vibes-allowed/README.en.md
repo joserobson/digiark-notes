@@ -25,7 +25,7 @@
 Dex Horthy shares how his 3-person team spent 8 weeks restructuring their agent workflow, reaching 2–3x delivery in complex legacy codebases. Surveys of 100k devs show AI speeds up greenfield projects, but in legacy systems naive usage (pushing the same thread until context overflows with negative trajectories and huge MCP JSON dumps) creates rework.
 
 ### 2. Dumb Zone, Subagents, and Intentional Compaction
-To stay in the smart zone (<40% of ~168k tokens), HumanLayer uses **context-focused subagents** (reading whole files in isolation and returning only where relevant code lives) and **intentional compaction** (saving paths and line numbers to Markdown and restarting clean). This powers **Research → Plan → Implement**, always mapping real code instead of stale docs.
+To stay in the smart zone (<40% of ~168k tokens, avoiding the [dumb zone](../../concepts/dumb-zone/README.en.md)), HumanLayer uses [Context Engineering](../../concepts/context-engineering/README.en.md) with **context-focused subagents** (reading whole files in isolation and returning only where relevant code lives) and **intentional compaction** (saving paths and line numbers to Markdown and restarting clean). This powers **Research → Plan → Implement**, always mapping real code instead of stale docs.
 
 ### 3. Real Experiments, Mental Alignment, and Leadership
 Dex shares real extremes: in a 300k-line Rust codebase, he landed a CTO-approved fix overnight and 35k lines in a 7-hour Saturday; yet removing Hadoop in old Java stalled and forced a return to the whiteboard. Critiquing the "semantic diffusion" of *spec-driven development*, he champions **mental alignment**: tech leads review research and plans before code, and attach agent threads to PRs (like Mitchell Hashimoto).

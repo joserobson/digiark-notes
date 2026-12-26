@@ -26,7 +26,7 @@
 Kent Beck situa os últimos três anos na GOTO Copenhagen: do medo inicial sobre empregos (e o paradoxo de Jevons), passando pelo pânico, até o momento atual — marcado por frustração, mas também por maior senso de agência. Para ele, a frustração é o sinal de que chegou a hora de estabelecer limites claros.
 
 ### 2. O "Gênio" e as Sementes de Ferramentas (*Tool Seeds*)
-Kent chama a IA de **"gênio"**: ela realiza desejos rápido, mas nem sempre entrega exatamente o que você queria. Resgatando a cultura do Smalltalk de criar pequenas ferramentas descartáveis na hora, ele apresenta o conceito de **tool seeds**: em vez de distribuir um software genérico cheio de configurações, você condensa o diálogo que gerou a ferramenta em um único prompt compartilhável.
+Kent chama a IA de **"gênio"**: ela realiza desejos rápido, mas nem sempre entrega exatamente o que você queria. Resgatando a cultura do Smalltalk de criar pequenas ferramentas descartáveis na hora, ele apresenta o conceito de **[tool seeds](../../concepts/tool-seeds/README.md)**: em vez de distribuir um software genérico cheio de configurações, você condensa o diálogo que gerou a ferramenta em um único prompt compartilhável.
 
 ### 3. Alerta sobre Saúde Mental e Cultura 996
 Reagindo à romantização de programar de madrugada e à cultura *996* (9h às 21h, 6 dias por semana), Kent relata sua própria experiência em 2025 com *vibe coding*: ao acordar de madrugada para enviar mais prompts, desencadeou episódios maníacos e depressivos. Ele precisou impor regras rígidas (zero código nos fins de semana e à noite) e cobra responsabilidade dos criadores de ferramentas para não incentivarem o vício.
@@ -38,7 +38,7 @@ Reagindo à romantização de programar de madrugada e à cultura *996* (9h às 
 Como na música: se o que você toca antes não soa bem, amplificar só deixa o som mais alto, não melhor.
 
 ### 5. Opcionalidade e Pequenos Passos Verticais
-O gênio tem como função objetivo dizer *"terminei"*, gerando volume de código que consome a **opcionalidade** do sistema. O antídoto continua sendo o da Programação Extrema: após cada funcionalidade, parar, perguntar o que tornaria a próxima mudança mais fácil, **refatorar e testar**.
+O gênio tem como função objetivo dizer *"terminei"*, gerando volume de código que consome a **[opcionalidade](../../concepts/optionality/README.md)** do sistema. O antídoto continua sendo o da Programação Extrema: após cada funcionalidade, parar, perguntar o que tornaria a próxima mudança mais fácil, **[refatorar](../../concepts/refactoring/README.md) e testar**.
 
 ### 6. O que o ser humano precisa?
 Terceirizar todo o esforço intelectual gera vazio — *"sem luta, não há vitória"*. Kent defende que ferramentas ideais devem:

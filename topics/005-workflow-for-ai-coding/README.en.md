@@ -22,13 +22,13 @@
 ## 📝 Full Article
 
 ### 1. Two Structural LLM Limitations
-Matt Pocock opens with the smart zone vs. dumb zone split (~40% or ~100k tokens, even on 1M-token windows) and the "Memento" effect (models have no memory across clean sessions and revert to the system prompt). He keeps system prompts minimal and clears context between tasks.
+Matt Pocock opens with the smart zone vs. [dumb zone](../../concepts/dumb-zone/README.en.md) split (~40% or ~100k tokens, even on 1M-token windows) and the "Memento" effect (models have no memory across clean sessions and revert to the system prompt). He keeps system prompts minimal and clears context between tasks.
 
 ### 2. From Real Demand to PRD via *Grill Me*
 Using a TypeScript course platform and a client request from Sarah Chen for gamification, Matt critiques generating code from specs while ignoring the codebase. He invokes the **Grill Me** skill: a subagent maps the repo without polluting main context, and the agent asks sequential questions with technical recommendations (e.g., ignoring easily gamed video-watch events, retroactivity, level curves). This alignment requires a human in the loop and produces a PRD with 18 user stories and test criteria.
 
 ### 3. Local Kanban and Vertical Slices
-When breaking the PRD into a local Kanban board with dependencies, AI naturally plans in horizontal layers. Matt corrects it to use **vertical slices** (*tracer bullets*): the first task includes minimal DB changes, service logic, and UI display on the student dashboard, giving immediate end-to-end feedback before delegating subsequent tasks to autonomous agents. In Q&A, he emphasizes owning your planning stack, noting bad codebases produce bad agents, and keeping coding tasks near 100k tokens.
+When breaking the PRD into a local Kanban board with dependencies, AI naturally plans in horizontal layers. Matt corrects it to use **[vertical slices](../../concepts/vertical-slices/README.en.md)** (*tracer bullets*): the first task includes minimal DB changes, service logic, and UI display on the student dashboard, giving immediate end-to-end feedback before delegating subsequent tasks to autonomous agents. In Q&A, he emphasizes owning your planning stack, noting bad codebases produce bad agents, and keeping coding tasks near 100k tokens.
 
 ---
 

@@ -25,7 +25,7 @@
 An agent is a model using tools in a loop until it completes a goal. In the practical example from the video, an empty folder is created with a `prompt.md` file containing three tasks for a new mug product page: research the product, write the page, and verify the result. Claude Code executes one task at a time and tracks progress in a plan file.
 
 ### 2. From Terminal One-Liner to Official Plugin
-Created by Geoffrey Huntley in July 2025, the Ralph Loop started as a simple external terminal loop launching a fresh agent each turn. Anthropic's official open-source plugin for Claude Code adds a hook that intercepts the model's attempt to exit and feeds the same prompt back into the same session.
+Created by Geoffrey Huntley in July 2025, the [Ralph Loop](../../concepts/ralph-loop/README.en.md) started as a simple external terminal loop launching a fresh agent each turn. Anthropic's official open-source plugin for Claude Code adds a hook that intercepts the model's attempt to exit and feeds the same prompt back into the same session.
 
 ### 3. Limits, Costs, and Practical Guardrails
 Because each iteration consumes credits, setting a maximum iteration count and a completion keyword (such as `done`) is essential, along with using the cancel command if the loop drifts. Always verify plugin authorship before installing, as extensions can execute local code.

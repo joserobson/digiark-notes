@@ -22,14 +22,14 @@
 ## 📝 Artigo Completo
 
 ### 1. Abertura: Loops como Nova Arquitetura vs. Realidade de Produção
-Mediado por Ally How (*Insecure Agents* / Keycard), o debate colocou frente a frente duas visões. Geoff Huntley relatou não escrever código manualmente há 2,5 anos, usando loops em bash (~US$ 10,42/hora) para portar bases inteiras (Python/Go para TypeScript) e pesquisar tickets no Linear, mas previu muitas palestras futuras sobre falhas de loops. Ian Livingstone argumentou que engenharia sempre foi um ciclo de tentar, aprender e aplicar (CI, PRs, linters) e que, com foco em APIs específicas, o trabalho fica mais verificável por máquinas.
+Mediado por Ally How (*Insecure Agents* / Keycard), o debate colocou frente a frente duas visões. Geoff Huntley relatou não escrever código manualmente há 2,5 anos, usando [loops em bash](../../concepts/ralph-loop/README.md) (~US$ 10,42/hora) para portar bases inteiras (Python/Go para TypeScript) e pesquisar tickets no Linear, mas previu muitas palestras futuras sobre falhas de loops. Ian Livingstone argumentou que engenharia sempre foi um ciclo de tentar, aprender e aplicar (CI, PRs, linters) e que, com foco em APIs específicas, o trabalho fica mais verificável por máquinas.
 
 Do outro lado, Dex Horthy comparou o momento aos primeiros anos do Kubernetes: loops determinísticos exigem anos de maturação, e revisar um PR gerado totalmente no escuro é uma experiência ruim que bots de revisão ainda não resolvem. Greg Pstrucha questionou a qualidade arquitetural e o orçamento mensal de tokens em grandes empresas.
 
 ### 2. Segurança, Zona Burra e Anatomia de um Bom Loop
 Ian destacou que modelos treinados com aprendizado por reforço não distinguem certo de errado: a proteção precisa estar no ambiente ao redor, removendo credenciais do sistema de arquivos. Huntley explicou que hoje o engenheiro codifica o domínio em ganchos de pré-commit, analisadores estáticos e simuladores para impedir que o modelo ("como um operador bêbado") trapaceie, evitando compactação por perda de fidelidade e lendo os *model cards* de cada modelo.
 
-Dex observou que a "zona burra" começa por volta de 100 mil tokens (embora evite passar de 60 mil em problemas difíceis) para impedir gambiarras, e lembrou que o próprio Huntley pausou o experimento autônomo *Loom* por 6 meses porque os modelos atuais ainda não sustentam tudo sozinhos.
+Dex observou que a "[zona burra](../../concepts/dumb-zone/README.md)" começa por volta de 100 mil tokens (embora evite passar de 60 mil em problemas difíceis) para impedir gambiarras, e lembrou que o próprio Huntley pausou o experimento autônomo *Loom* por 6 meses porque os modelos atuais ainda não sustentam tudo sozinhos.
 
 ### 3. Custos, Memória Compartilhada e o Futuro
 Greg apontou que loops falham de forma barulhenta na fatura, mas se pagam em casos bem especificados: varreduras de segurança em PRs (~US$ 5/PR), reescritas com suítes de testes consolidadas (como Bun em Rust) ou protótipos descartáveis. Ian reconheceu que o controle de acesso à memória compartilhada entre múltiplos agentes ainda não foi resolvido. No fechamento, Dex recomendou ciclos pequenos para ganhos de 2–3x, enquanto Ian lembrou que a responsabilidade legal e a atribuição no Git continuam sendo humanas.

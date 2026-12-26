@@ -26,7 +26,7 @@
 Kent Beck frames the past three years at GOTO Copenhagen: from initial job fears (and Jevons' paradox), through panic, to today's mix of frustration and greater agency. To him, frustration is a clear signal that it's time to set boundaries.
 
 ### 2. The "Genie" and Tool Seeds
-Kent calls AI a **"genie"**: it grants wishes fast, though not always what you actually meant. Drawing from Smalltalk's culture of disposable micro-tools, he introduces **tool seeds**: instead of shipping generic software full of settings and bugs, condense the dialogue into a single shareable prompt.
+Kent calls AI a **"genie"**: it grants wishes fast, though not always what you actually meant. Drawing from Smalltalk's culture of disposable micro-tools, he introduces **[tool seeds](../../concepts/tool-seeds/README.en.md)**: instead of shipping generic software full of settings and bugs, condense the dialogue into a single shareable prompt.
 
 ### 3. Mental Health & 996 Culture Warning
 Pushing back against romanticizing 2 AM prompting and *996* culture, Kent opens up about his 2025 *vibe coding* experience—waking up at night to send prompts triggered manic and depressive episodes. He had to enforce strict limits (no weekend or late-night coding) and urges toolmakers to take responsibility rather than encouraging addiction.
@@ -38,7 +38,7 @@ Pushing back against romanticizing 2 AM prompting and *996* culture, Kent opens 
 Just like music: if what you play doesn't sound good, amplifying it only makes it louder, not better.
 
 ### 5. Optionality & Small Vertical Steps
-The genie's objective function is to say *"I'm done"*, producing code volume that consumes **optionality**. The antidote comes from Extreme Programming: after each feature, pause, ask what would make the next change easier, **refactor, and test**.
+The genie's objective function is to say *"I'm done"*, producing code volume that consumes **[optionality](../../concepts/optionality/README.en.md)**. The antidote comes from Extreme Programming: after each feature, pause, ask what would make the next change easier, **[refactor](../../concepts/refactoring/README.en.md), and test**.
 
 ### 6. What Do Humans Need?
 Outsourcing all intellectual effort leaves an empty feeling—*"no struggle, no victory"*. Ideal tools should:
