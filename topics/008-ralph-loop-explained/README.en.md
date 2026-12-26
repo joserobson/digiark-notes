@@ -2,8 +2,8 @@
 
 > **1-sentence summary:** How the Ralph Loop works—the minimalist cycle that re-sends the same prompt until tasks are objectively done within a strict iteration cap.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=nGb0jmF-tP0)
-- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=6SArQtwzXNo)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=S_QBJmFfeH4)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=PPL_OoiHHQ4)
 - 🌐 **Original Talk:** [The AI Toolbox • YouTube](https://www.youtube.com/watch?v=Ae2SG6du3G0)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-26
@@ -44,5 +44,5 @@ Whereas the original starts a clean session each turn, Anthropic's official open
 
 ## 🔗 Links & References
 - [Original Talk — The AI Toolbox](https://www.youtube.com/watch?v=Ae2SG6du3G0)
-- [Summary Video in Portuguese (Digiark)](https://www.youtube.com/watch?v=nGb0jmF-tP0)
-- [Extended Video in Portuguese (Digiark)](https://www.youtube.com/watch?v=6SArQtwzXNo)
+- [Summary Video in Portuguese (Digiark)](https://www.youtube.com/watch?v=S_QBJmFfeH4)
+- [Extended Video in Portuguese (Digiark)](https://www.youtube.com/watch?v=PPL_OoiHHQ4)

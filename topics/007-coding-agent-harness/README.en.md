@@ -2,8 +2,8 @@
 
 > **1-sentence summary:** A hands-on workshop building a full TypeScript coding agent harness from scratch—tools, guardrails, prompt caching, clean-context phases, and offline execution with Granite 4.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=7sLbhU4z6FQ)
-- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=IikKAHpG1rI)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=eCoNFZ4zUnQ)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=ZhtdPD0XwVA)
 - 🌐 **Original Talk:** [Tejas Kumar, IBM • AI Engineer](https://www.youtube.com/watch?v=hUCn9ZnXujQ)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-25
@@ -43,5 +43,5 @@ In internal experiments, a 120-step task in a single thread achieved only **29% 
 
 ## 🔗 Links & References
 - [Original Talk — Tejas Kumar, IBM (AI Engineer)](https://www.youtube.com/watch?v=hUCn9ZnXujQ)
-- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=7sLbhU4z6FQ)
-- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=IikKAHpG1rI)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=eCoNFZ4zUnQ)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=ZhtdPD0XwVA)

@@ -2,8 +2,8 @@
 
 > **Resumo em 1 frase:** Workshop prático construindo um *harness* completo em TypeScript do zero — ferramentas, guardrails, cache de prompt, fases com contexto limpo e execução offline com Granite 4.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=7sLbhU4z6FQ)
-- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=IikKAHpG1rI)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=eCoNFZ4zUnQ)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=ZhtdPD0XwVA)
 - 🌐 **Palestra Original:** [Tejas Kumar, IBM • AI Engineer](https://www.youtube.com/watch?v=hUCn9ZnXujQ)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-25
@@ -43,5 +43,5 @@ Em experimentos internos, uma tarefa de 120 passos em conversa única teve apena
 
 ## 🔗 Links e Referências
 - [Palestra Original — Tejas Kumar, IBM (AI Engineer)](https://www.youtube.com/watch?v=hUCn9ZnXujQ)
-- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=7sLbhU4z6FQ)
-- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=IikKAHpG1rI)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=eCoNFZ4zUnQ)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=ZhtdPD0XwVA)

@@ -2,8 +2,8 @@
 
 > **Resumo em 1 frase:** A evolução de 4 anos da engenharia de agentes (2022–2026): por que o loop central nunca mudou, mas tudo ao redor dele determinou o sucesso em produção.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=8qIF7gsGhW4)
-- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=lcquSjGgiFQ)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=2Ec9y0BGHcA)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=CHdH3e74nJk)
 - 🌐 **Palestra Original:** [Agent Loop Engineering • little five flower starfish](https://www.youtube.com/watch?v=2j6At1UBwV8)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-25
@@ -44,5 +44,5 @@ Em meados de 2025, pesquisas sobre *context rot* em 18 modelos levaram à [engen
 
 ## 🔗 Links e Referências
 - [Palestra Original — little five flower starfish](https://www.youtube.com/watch?v=2j6At1UBwV8)
-- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=8qIF7gsGhW4)
-- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=lcquSjGgiFQ)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=2Ec9y0BGHcA)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=CHdH3e74nJk)

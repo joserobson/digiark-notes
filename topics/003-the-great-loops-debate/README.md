@@ -2,8 +2,8 @@
 
 > **Resumo em 1 frase:** Debate ao estilo Oxford entre Ian Livingstone, Geoff Huntley, Dex Horthy e Greg Pstrucha sobre onde loops autônomos de IA realmente funcionam, seus custos e por que a revisão humana continua essencial.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=0vgdFwSSCyc)
-- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=a-LPds2tqDc)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=P_JVaYua-ic)
 - 🌐 **Palestra Original:** [The Great Loops Debate • @insecure-agents](https://youtu.be/c35YoMdnI78?is=nRlF89hqBUITwPda)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-25
@@ -48,5 +48,5 @@ Greg apontou que loops falham de forma barulhenta na fatura, mas se pagam em cas
 
 ## 🔗 Links e Referências
 - [Palestra Original — @insecure-agents](https://youtu.be/c35YoMdnI78?is=nRlF89hqBUITwPda)
-- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=0vgdFwSSCyc)
-- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=a-LPds2tqDc)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=P_JVaYua-ic)

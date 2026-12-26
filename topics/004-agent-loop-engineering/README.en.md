@@ -2,8 +2,8 @@
 
 > **1-sentence summary:** Four years of agent engineering evolution (2022–2026): why the core loop never changed, while everything built around it determined production success.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=8qIF7gsGhW4)
-- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=lcquSjGgiFQ)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=2Ec9y0BGHcA)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=CHdH3e74nJk)
 - 🌐 **Original Talk:** [Agent Loop Engineering • little five flower starfish](https://www.youtube.com/watch?v=2j6At1UBwV8)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-25
@@ -44,5 +44,5 @@ Mid-2025 *context rot* research across 18 models drove [context engineering](../
 
 ## 🔗 Links & References
 - [Original Talk — little five flower starfish](https://www.youtube.com/watch?v=2j6At1UBwV8)
-- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=8qIF7gsGhW4)
-- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=lcquSjGgiFQ)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=2Ec9y0BGHcA)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=CHdH3e74nJk)

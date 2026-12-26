@@ -2,8 +2,8 @@
 
 > **1-sentence summary:** How HumanLayer achieved 2–3x delivery in legacy systems using *Research → Plan → Implement*, context-focused subagents, and intentional compaction below 40%.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=Kqsjocc788E)
-- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=2wJb94qZ_kw)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=XEbV0CJFuUY)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=kBrVA83IL3Y)
 - 🌐 **Original Talk:** [Dex Horthy, HumanLayer • AI Engineer](https://www.youtube.com/watch?v=rmvDxxNubIg)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-25
@@ -43,5 +43,5 @@ Dex shares real extremes: in a 300k-line Rust codebase, he landed a CTO-approved
 
 ## 🔗 Links & References
 - [Original Talk — Dex Horthy, HumanLayer (AI Engineer)](https://www.youtube.com/watch?v=rmvDxxNubIg)
-- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=Kqsjocc788E)
-- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=2wJb94qZ_kw)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=XEbV0CJFuUY)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=kBrVA83IL3Y)

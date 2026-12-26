@@ -2,8 +2,8 @@
 
 > **1-sentence summary:** An Oxford-style debate featuring Ian Livingstone, Geoff Huntley, Dex Horthy, and Greg Pstrucha on where autonomous AI loops actually work, their economics, and why human code review still matters.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=0vgdFwSSCyc)
-- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=a-LPds2tqDc)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=P_JVaYua-ic)
 - 🌐 **Original Talk:** [The Great Loops Debate • @insecure-agents](https://youtu.be/c35YoMdnI78?is=nRlF89hqBUITwPda)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-25
@@ -48,5 +48,5 @@ Greg observed loops fail loudly on the bill, but pay off in well-specified niche
 
 ## 🔗 Links & References
 - [Original Talk — @insecure-agents](https://youtu.be/c35YoMdnI78?is=nRlF89hqBUITwPda)
-- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=0vgdFwSSCyc)
-- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=a-LPds2tqDc)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=P_JVaYua-ic)

@@ -2,8 +2,8 @@
 
 > **Resumo em 1 frase:** Como funciona o Ralph Loop — o ciclo minimalista que reenvia o mesmo prompt até a conclusão objetiva das tarefas com limite de iterações.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=nGb0jmF-tP0)
-- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=6SArQtwzXNo)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=S_QBJmFfeH4)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=PPL_OoiHHQ4)
 - 🌐 **Palestra Original:** [The AI Toolbox • YouTube](https://www.youtube.com/watch?v=Ae2SG6du3G0)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-26
@@ -44,5 +44,5 @@ Enquanto a versão original inicia uma sessão limpa a cada volta, o plugin ofic
 
 ## 🔗 Links e Referências
 - [Palestra Original — The AI Toolbox](https://www.youtube.com/watch?v=Ae2SG6du3G0)
-- [Vídeo Resumo em Português (Digiark)](https://www.youtube.com/watch?v=nGb0jmF-tP0)
-- [Vídeo Estendido em Português (Digiark)](https://www.youtube.com/watch?v=6SArQtwzXNo)
+- [Vídeo Resumo em Português (Digiark)](https://www.youtube.com/watch?v=S_QBJmFfeH4)
+- [Vídeo Estendido em Português (Digiark)](https://www.youtube.com/watch?v=PPL_OoiHHQ4)

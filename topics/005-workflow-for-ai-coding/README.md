@@ -2,8 +2,8 @@
 
 > **Resumo em 1 frase:** Workshop prático de 2 horas mostrando como ir de uma ideia de produto até a execução com agentes usando entrevista *Grill Me*, PRD e fatias verticais.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=qr3DFs6noK0)
-- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=HI3Vml7Nzhk)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=34He6LAu7iU)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=A_zOjqdZDSE)
 - 🌐 **Palestra Original:** [Matt Pocock • AI Engineer](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-25
@@ -43,5 +43,5 @@ Ao quebrar o PRD em um quadro Kanban local com dependências, a IA tende a plane
 
 ## 🔗 Links e Referências
 - [Palestra Original — Matt Pocock (AI Engineer)](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
-- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=qr3DFs6noK0)
-- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=HI3Vml7Nzhk)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=34He6LAu7iU)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=A_zOjqdZDSE)

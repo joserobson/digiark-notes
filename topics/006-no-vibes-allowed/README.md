@@ -2,8 +2,8 @@
 
 > **Resumo em 1 frase:** Como a HumanLayer alcançou 2–3x mais entrega em sistemas legados usando *Research → Plan → Implement*, subagentes de contexto e compactação intencional abaixo de 40%.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=Kqsjocc788E)
-- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=2wJb94qZ_kw)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=XEbV0CJFuUY)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=kBrVA83IL3Y)
 - 🌐 **Palestra Original:** [Dex Horthy, HumanLayer • AI Engineer](https://www.youtube.com/watch?v=rmvDxxNubIg)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-25
@@ -43,5 +43,5 @@ Dex mostra extremos reais: em 300 mil linhas de Rust, entregou uma correção ac
 
 ## 🔗 Links e Referências
 - [Palestra Original — Dex Horthy, HumanLayer (AI Engineer)](https://www.youtube.com/watch?v=rmvDxxNubIg)
-- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=Kqsjocc788E)
-- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=2wJb94qZ_kw)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=XEbV0CJFuUY)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=kBrVA83IL3Y)

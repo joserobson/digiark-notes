@@ -2,8 +2,8 @@
 
 > **1-sentence summary:** A 2-hour practical workshop showing how to go from a product idea to agent execution using the *Grill Me* interview, a PRD, and vertical slices.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=qr3DFs6noK0)
-- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=HI3Vml7Nzhk)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=34He6LAu7iU)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=A_zOjqdZDSE)
 - 🌐 **Original Talk:** [Matt Pocock • AI Engineer](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-25
@@ -43,5 +43,5 @@ When breaking the PRD into a local Kanban board with dependencies, AI naturally 
 
 ## 🔗 Links & References
 - [Original Talk — Matt Pocock (AI Engineer)](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
-- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=qr3DFs6noK0)
-- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=HI3Vml7Nzhk)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=34He6LAu7iU)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=A_zOjqdZDSE)
