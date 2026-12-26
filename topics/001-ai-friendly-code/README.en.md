@@ -33,13 +33,13 @@ Adam Tornhill opens his GOTO Copenhagen talk by challenging the idea that everyt
 AI enters a mode of **self-sabotage**: generating overly complex code (deep nesting, bloated functions, fragile error handling) that it can no longer safely modify later. And 95% of software cost happens in maintenance after the first release.
 
 ### 3. Code Health for Machines (*Code for Machines*)
-Using the **Code Health** metric (1 to 10 scale), the *Code for Machines* study tested models against strong automated test suites:
+Using the **[Code Health](../../concepts/code-health/README.en.md)** metric (1 to 10 scale), the *Code for Machines* study tested models against strong automated test suites:
 - A Code Health of **9.0** is readable for humans, yet AI test-breakage already rises by nearly **60%**.
 - To keep defect risk under control with agents, teams must aim for **Code Health ≥ 9.5** (ideally **10**).
 
 ### 4. MCP Safeguards & *Street Fighter 3*
 To prevent code degradation:
-1. **New code:** integrating Code Health into an **MCP server** connected to the agent creates a self-correcting refactoring loop before human review.
+1. **New code:** integrating Code Health into an **[MCP server](../../concepts/mcp/README.en.md)** connected to the agent creates a self-correcting [refactoring](../../concepts/refactoring/README.en.md) loop before human review.
 2. **Legacy code:** industry average Code Health is **5.15**. Alone, agents barely fix 20% of issues in decent code; with MCP feedback and strict regression tests, they plan consistent improvements.
 
 In the **Street Fighter 3** experiment (300k lines of 25-year-old C code):
@@ -47,8 +47,8 @@ In the **Street Fighter 3** experiment (300k lines of 25-year-old C code):
 - Claude Opus built a **codebase-specific refactoring playbook**, discovering patterns like *action parameters* (function pointers to deduplicate X/Y axis logic).
 - **Business impact:** healthy code reduced **token consumption by 40–45%** for new features and cut AI-induced defects by **17%**.
 
-### 5. The Next Frontier: Behavioral Code Analysis
-Analyzing Meta's *Folly* codebase, Adam shows how *god classes* modified by dozens of authors/agents in short windows become merge-conflict bottlenecks. Module-level quality is now automatable; the next frontier is scaling AI-friendliness to **design and architecture**.
+### 5. The Next Frontier: [Behavioral Code Analysis](../../concepts/behavioral-code-analysis/README.en.md)
+Analyzing Meta's *Folly* codebase, Adam shows how *[god classes](../../concepts/god-class/README.en.md)* modified by dozens of authors/agents in short windows become merge-conflict bottlenecks. Module-level quality is now automatable; the next frontier is scaling AI-friendliness to **design and architecture**.
 
 ---
 

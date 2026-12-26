@@ -33,13 +33,13 @@ Dados de 2025 e do relatório *AI Whiplash* mostram o outro lado:
 A IA entra em modo de **autossabotagem**: gera código complexo demais (aninhamento profundo, funções gigantes, tratamento de erros frágil) que ela própria não consegue modificar com segurança depois. E 95% do custo de um software está na manutenção após o primeiro lançamento.
 
 ### 3. Code Health para Máquinas (*Code for Machines*)
-Usando a métrica **Code Health** (escala de 1 a 10), o estudo *Code for Machines* testou modelos em problemas com suítes fortes de testes:
+Usando a métrica **[Code Health](../../concepts/code-health/README.md)** (escala de 1 a 10), o estudo *Code for Machines* testou modelos em problemas com suítes fortes de testes:
 - Um Code Health de **9,0** já é legível para humanos, mas nesse nível a taxa de quebra de testes pela IA sobe quase **60%**.
 - Para manter o risco sob controle com agentes, o código precisa mirar em **Code Health ≥ 9,5** (idealmente **10**).
 
 ### 4. Salvaguarda via MCP e o caso *Street Fighter 3*
 Para evitar código degradado:
-1. **Código novo:** integrar o Code Health em um **servidor MCP** conectado ao agente cria um ciclo de refatoração autocorretiva antes mesmo da revisão humana.
+1. **Código novo:** integrar o Code Health em um **[servidor MCP](../../concepts/mcp/README.md)** conectado ao agente cria um ciclo de [refatoração](../../concepts/refactoring/README.md) autocorretiva antes mesmo da revisão humana.
 2. **Código legado:** a média do mercado tem Code Health **5,15**. Sozinhos, agentes corrigem pouco. Conectados ao MCP e guiados por testes rígidos de regressão, o resultado muda de patamar.
 
 No experimento com o código-fonte de **Street Fighter 3** (300 mil linhas em C, 25 anos):
@@ -47,8 +47,8 @@ No experimento com o código-fonte de **Street Fighter 3** (300 mil linhas em C,
 - O próprio modelo (Claude Opus) construiu um **manual de refatoração específico da base**, descobrindo padrões como o *parâmetro de ação* (ponteiros de função para eliminar duplicação entre eixos X e Y).
 - **Impacto financeiro:** código saudável reduziu em **40% a 45% o consumo de tokens** para novas funcionalidades e em **17%** os defeitos induzidos por IA.
 
-### 5. A próxima fronteira: Análise Comportamental
-Olhando para a base *Folly* (Meta), Adam mostra que *god classes* alteradas por dezenas de autores/agentes em janelas curtas geram engarrafamentos e conflitos constantes de merge. Resolver a qualidade no nível de módulo já é automatizável; o próximo passo é escalar a amigabilidade para IA no nível de **design e arquitetura**.
+### 5. A próxima fronteira: [Análise Comportamental](../../concepts/behavioral-code-analysis/README.md)
+Olhando para a base *Folly* (Meta), Adam mostra que *[god classes](../../concepts/god-class/README.md)* alteradas por dezenas de autores/agentes em janelas curtas geram engarrafamentos e conflitos constantes de merge. Resolver a qualidade no nível de módulo já é automatizável; o próximo passo é escalar a amigabilidade para IA no nível de **design e arquitetura**.
 
 ---
 
