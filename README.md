@@ -32,16 +32,23 @@ Repositório oficial da [**Digiark**](https://digiark.com.br) (por José Robson)
 
 Explore os termos e conceitos interligados extraídos dos vídeos na [**Base de Conhecimento (`concepts/`)**](./concepts/README.md):
 
-- **[Code Health](./concepts/code-health/README.md)**
-  ├── [Behavioral Code Analysis](./concepts/behavioral-code-analysis/README.md)
-  ├── [God Class](./concepts/god-class/README.md)
-  ├── [Refactoring](./concepts/refactoring/README.md) ──▶ [Optionality](./concepts/optionality/README.md) ──▶ [Vertical Slices](./concepts/vertical-slices/README.md)
-  └── [MCP](./concepts/mcp/README.md)
-- **[ReAct](./concepts/react-pattern/README.md)** ──▶ **[Agent Harness](./concepts/agent-harness/README.md)**
-  ├── [MCP](./concepts/mcp/README.md)
-  └── [Context Engineering](./concepts/context-engineering/README.md) ──▶ [Dumb Zone](./concepts/dumb-zone/README.md)
-- **[Tool Seeds](./concepts/tool-seeds/README.md)** ──▶ [Context Engineering](./concepts/context-engineering/README.md)
-- **[Ralph Loop](./concepts/ralph-loop/README.md)** ──▶ [Dumb Zone](./concepts/dumb-zone/README.md) · [Context Engineering](./concepts/context-engineering/README.md) · [Agent Harness](./concepts/agent-harness/README.md)
+```mermaid
+flowchart LR
+    CH["Code Health"] --> BCA["Behavioral Code Analysis"]
+    CH --> GC["God Class"]
+    CH --> REF["Refactoring"]
+    CH --> MCP["MCP"]
+    REF --> OPT["Optionality"]
+    OPT --> VS["Vertical Slices"]
+    TS["Tool Seeds"] --> CE["Context Engineering"]
+    REACT["ReAct"] --> AH["Agent Harness"]
+    AH --> CE
+    AH --> MCP
+    CE --> DZ["Dumb Zone"]
+    RL["Ralph Loop"] --> DZ
+    RL --> CE
+    RL --> AH
+```
 
 ---
 
