@@ -28,6 +28,30 @@ Repositório oficial da [**Digiark**](https://digiark.com.br) (por José Robson)
 
 ---
 
+## 🧠 Grafo de Conhecimento
+
+Explore os termos e conceitos interligados extraídos dos vídeos na [**Base de Conhecimento (`concepts/`)**](./concepts/README.md):
+
+```mermaid
+flowchart LR
+    CH["Code Health"] --> BCA["Behavioral Code Analysis"]
+    CH --> GC["God Class"]
+    CH --> REF["Refactoring"]
+    CH --> MCP["MCP"]
+    REF --> OPT["Optionality"]
+    OPT --> VS["Vertical Slices"]
+    TS["Tool Seeds"] --> CE["Context Engineering"]
+    REACT["ReAct"] --> AH["Agent Harness"]
+    AH --> CE
+    AH --> MCP
+    CE --> DZ["Dumb Zone"]
+    RL["Ralph Loop"] --> DZ
+    RL --> CE
+    RL --> AH
+```
+
+---
+
 ## 🗂️ Como navegar
 
 Cada pasta em [`topics/`](./topics) representa um vídeo/artigo e contém:

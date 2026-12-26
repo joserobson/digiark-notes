@@ -28,6 +28,30 @@ Official repository by [**Digiark**](https://digiark.com.br) (by José Robson) f
 
 ---
 
+## 🧠 Knowledge Graph
+
+Explore the interconnected terms and concepts extracted from the videos in the [**Knowledge Base (`concepts/`)**](./concepts/README.en.md):
+
+```mermaid
+flowchart LR
+    CH["Code Health"] --> BCA["Behavioral Code Analysis"]
+    CH --> GC["God Class"]
+    CH --> REF["Refactoring"]
+    CH --> MCP["MCP"]
+    REF --> OPT["Optionality"]
+    OPT --> VS["Vertical Slices"]
+    TS["Tool Seeds"] --> CE["Context Engineering"]
+    REACT["ReAct"] --> AH["Agent Harness"]
+    AH --> CE
+    AH --> MCP
+    CE --> DZ["Dumb Zone"]
+    RL["Ralph Loop"] --> DZ
+    RL --> CE
+    RL --> AH
+```
+
+---
+
 ## 🗂️ How to navigate
 
 Each folder in [`topics/`](./topics) represents a video/article and contains:
