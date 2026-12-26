@@ -10,6 +10,7 @@ Como mostrou Tejas Kumar (IBM), dividir uma tarefa longa de 120 passos em fases 
 ## 🎬 Onde aparece nos vídeos
 - [004 — Agent Loop Engineering](../../topics/004-agent-loop-engineering/README.md) — *Consolidação do Harness Engineering em 2026 ("o harness dirige, os agentes executam").*
 - [007 — Coding Agent Harness](../../topics/007-coding-agent-harness/README.md) — *Construção prática de um harness completo em TypeScript do zero por Tejas Kumar.*
+- [009 — Engenharia de Harness para Agentes de IA](../../topics/009-harness-engineering-se-radio-730/README.md) — *Birgitta Boeckeler estrutura o harness em guias (preventivos) e sensores (corretivos).*
 
 ## 🔗 Conceitos Relacionados
 - [Context Engineering](../context-engineering/README.md)

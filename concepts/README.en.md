@@ -4,7 +4,7 @@ Index of terms and concepts extracted from **Digiark Notes** videos, with defini
 
 | Concept | Summary | Videos |
 | :--- | :--- | :--- |
-| [Agent Harness](./agent-harness/README.en.md) | Deterministic infrastructure around an LLM (loop, tools, guardrails, and context) | [004](../topics/004-agent-loop-engineering/README.en.md), [007](../topics/007-coding-agent-harness/README.en.md) |
+| [Agent Harness](./agent-harness/README.en.md) | Deterministic infrastructure around an LLM (loop, tools, guardrails, and context) | [004](../topics/004-agent-loop-engineering/README.en.md), [007](../topics/007-coding-agent-harness/README.en.md), [009](../topics/009-harness-engineering-se-radio-730/README.en.md) |
 | [Behavioral Code Analysis](./behavioral-code-analysis/README.en.md) | Code analysis based on temporal evolution (Git history) and team collaboration | [001](../topics/001-ai-friendly-code/README.en.md) |
 | [Code Health](./code-health/README.en.md) | A 1–10 metric measuring how easy code is to understand and maintain (for humans and AI) | [001](../topics/001-ai-friendly-code/README.en.md) |
 | [Context Engineering](./context-engineering/README.en.md) | Dynamic management of everything entering an LLM's context window | [004](../topics/004-agent-loop-engineering/README.en.md), [006](../topics/006-no-vibes-allowed/README.en.md), [007](../topics/007-coding-agent-harness/README.en.md) |
