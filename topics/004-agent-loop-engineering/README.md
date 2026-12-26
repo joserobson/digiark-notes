@@ -12,39 +12,37 @@
 ---
 
 ## ⚡ TL;DR (Pontos principais)
-- **O coração não mudou:** objetivo + ferramentas → resposta ou chamada de ferramenta → execução → retorno ao modelo. O que evoluiu foi o entorno.
-- **2022–2023 (ReAct & AutoGPT):** *Chain of Thought* e *ReAct* uniram pensamento e ação, mas agentes sem verificadores externos travavam em loops infinitos. O *function calling* em JSON trouxe estrutura.
-- **2024–2025 (Workflows, MCP & Contexto):** Anthropic padronizou conexões com **MCP** e recomendou simplicidade. Pesquisas sobre *context rot* mostraram degradação acima de **40% da janela** (*dumb zone*), popularizando compactação e prefixos estáveis para cache de KV.
-- **2026 (Harness & Loop Engineering):** *"o harness dirige, os agentes executam"* — combinando `AGENTS.md`, sandbox, testes, linters e avaliadores independentes com teto de orçamento.
+- **O coração não mudou:** objetivo + ferramentas → resposta ou chamada de ferramenta → execução → retorno ao modelo. O que mudou radicalmente foi o entorno desse loop.
+- **2022–2023 (ReAct → AutoGPT):** ideias pioneiras falhavam por falta de verificadores externos e critérios de parada; o *function calling* em JSON (jun/2023) trouxe o primeiro grande conserto.
+- **2024–2025 (MCP & Context Engineering):** benchmarks revelaram baixa confiabilidade em execuções repetidas; o foco migrou para evitar a *dumb zone* (>40% da janela), manter prefixos estáveis para cache de KV e salvar estado em Markdown.
+- **2026 (Harness & Loop Engineering):** "o *harness* dirige, os agentes executam" — separar planejador, gerador e avaliador com navegador real transforma protótipos quebrados em apps funcionais.
 
 ---
 
 ## 📝 Artigo Completo
 
-### 1. Dos primeiros ingredientes ao ReAct (2021–2022)
-WebGPT, robótica em ciclo fechado e *Chain of Thought* prepararam o terreno para o paper **ReAct** (outubro/2022), que uniu pensamento, ação e observação — mas já evidenciou o problema clássico de loops repetitivos.
+### 1. Dos Primeiros Ingredientes à Explosão do AutoGPT (2021–2023)
+Entre 2021 e 2022, WebGPT, projetos de robótica em ciclo fechado e *Chain of Thought* prepararam o terreno para o paper **ReAct** (out/2022), que uniu pensamento, ação e observação — mas já documentava o erro clássico de loops repetitivos. Em 2023, Toolformer, Reflexion, AutoGPT e BabyAGI geraram enorme entusiasmo, mas falhavam em tarefas reais porque o modelo criava subtarefas sem verificador externo nem critério de parada. Em junho de 2023, o *function calling* da OpenAI substituiu regex frágeis por JSON estruturado.
 
-### 2. A explosão e os limites de 2023
-Toolformer, Reflexion, AutoGPT e BabyAGI mostraram que modelos sem verificador externo não sabem quando parar. Em junho de 2023, o *function calling* em JSON substituiu regex frágeis.
+### 2. Workflows Agênticos, Benchmarks e Minimalismo (2024–2025)
+Em 2024, Andrew Ng popularizou workflows agênticos e Andrej Karpathy comparou o LLM ao kernel de um novo SO cuja RAM é a janela de contexto. Benchmarks como SWE-Bench, WebArena, OSWorld e Tau-Bench expuseram baixa confiabilidade, enquanto estudos de interface agente-computador mostraram que limitar saídas de busca e executar código Python aumentava o sucesso. Entre o fim de 2024 e 2025, a Anthropic lançou o MCP e o guia *Building Effective Agents*, pregando minimalismo (como no Claude Code).
 
-### 3. Workflows, Benchmarks e MCP (2024–2025)
-Andrew Ng popularizou workflows agênticos, Karpathy comparou o LLM ao kernel de um novo SO, e benchmarks (SWE-Bench, OSWorld) expuseram baixa confiabilidade. A Anthropic lançou o **MCP** e o guia *Building Effective Agents*, defendendo começar simples.
-
-### 4. Engenharia de Contexto e Harness (2025–2026)
-Com a descoberta do *context rot* (queda de performance acima de 40% da janela), surgiram a compactação em Markdown e o **Harness Engineering** (impulsionado pelo *Ralph Wiggum* de Geoffrey Huntley e consolidado por Mitchell Hashimoto e OpenAI): loop + memória (`AGENTS.md`) + sandbox + verificadores independentes.
+### 3. Context Engineering, Harness Engineering e Loops (2025–2026)
+Em meados de 2025, pesquisas sobre *context rot* em 18 modelos levaram à engenharia de contexto: evitar a *dumb zone* (>40%), aplicar compactação intencional, persistir estado em Markdown e estabilizar o prefixo para cache de KV (destacado pela Manus). Em fevereiro de 2026, impulsionados pelo Ralph Wiggum de Geoffrey Huntley, Mitchell Hashimoto e a OpenAI consolidaram o **Harness Engineering**: loop, `AGENTS.md`, sandbox, permissões, testes, linters e verificadores. Estudos da Anthropic mostraram que separar planejador, gerador e avaliador com navegador real transformava um protótipo quebrado de US$ 9 em uma aplicação jogável. Nos capítulos finais, a engenharia de loops coloca o humano como arquiteto de gatilhos, objetivos mensuráveis e tetos de custo.
 
 ---
 
 ## 🎯 Destaques Práticos
-1. Comece com um loop simples e poucas ferramentas bem desenhadas.
-2. Trate o contexto como orçamento limitado (prefixo estável para cache + estado em arquivos).
-3. Nunca use o mesmo modelo que gerou o código como único verificador.
-4. Defina condições de parada verificáveis por máquina e teto de orçamento.
-5. Esteja pronto para remover peças do *harness* conforme os modelos evoluem.
+- Comece com um loop simples e poucas ferramentas bem desenhadas.
+- Trate o contexto como um orçamento limitado, mantendo o prefixo estável para cache e o estado em arquivos.
+- Projete ferramentas pensadas para o agente, com saídas enxutas e erros claros.
+- Nunca use o mesmo modelo que gerou o código como único verificador.
+- Defina condições de parada verificáveis por máquina e teto de orçamento.
+- Esteja pronto para remover peças do seu *harness* sempre que novos modelos absorverem aquela capacidade.
 
 ---
 
 ## 🔗 Links e Referências
-- [Palestra Original — Agent Loop Engineering](https://www.youtube.com/watch?v=2j6At1UBwV8)
-- [Vídeo Resumo em Português (Digiark)](https://www.youtube.com/watch?v=8qIF7gsGhW4)
-- [Vídeo Estendido em Português (Digiark)](https://www.youtube.com/watch?v=lcquSjGgiFQ)
+- [Palestra Original — little five flower starfish](https://www.youtube.com/watch?v=2j6At1UBwV8)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=8qIF7gsGhW4)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=lcquSjGgiFQ)

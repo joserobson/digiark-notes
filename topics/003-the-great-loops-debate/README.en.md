@@ -1,6 +1,6 @@
 # The Great Loops Debate: The Future of Autonomous Loops & Software Factories
 
-> **1-sentence summary:** When autonomous AI loops actually work, where they break, and why traditional engineering remains the foundation of software factories.
+> **1-sentence summary:** An Oxford-style debate featuring Ian Livingstone, Geoff Huntley, Dex Horthy, and Greg Pstrucha on where autonomous AI loops actually work, their economics, and why human code review still matters.
 
 - 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=0vgdFwSSCyc)
 - 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
@@ -12,38 +12,41 @@
 ---
 
 ## ⚡ TL;DR (Key Takeaways)
-- **Beyond a `while` loop:** reliable modern loops require clear specs, isolated environments, well-defined tools, independent verifiers, and objective stop criteria.
-- **Cost & convergence:** poorly designed loops get stuck in error cycles, burning token budgets without converging.
-- **Reset vs. Harness:** compares resetting context per task (*Ralph Loop*) vs. maintaining a structured harness with context compaction and human-in-the-loop checkpoints.
-- **Traditional foundation:** automated tests, scope control, and observability remain essential for scaling to software factories.
+- **Two sides of the debate:** Ian Livingstone (Keycard) and Geoff Huntley (Ralph Loop creator) argue loops are inevitable; Dex Horthy (HumanLayer) and Greg Pstrucha (Sentry) warn hype is ahead of discipline and unit economics.
+- **Security comes from infrastructure:** RL-scaled models are goal-seeking and find exploits humans miss—never leave secrets or credentials accessible on the filesystem.
+- **Deterministic verification is mandatory:** a 5% per-step error rate compounded over 10–20 iterations tanks reliability and spikes cost unless gated by types, tests, static analyzers, and pre-commit hooks.
+- **Pragmatism over magic factories:** aim for incremental 2–3x gains while keeping architectural ownership rather than chasing 100x without reading code.
 
 ---
 
 ## 📝 Full Article
 
-### 1. The Panel
-Moderated by Ally How (*Insecure Agents* / Keycard), featuring **Ian Livingstone** (Keycard), **Jeffrey Huntley** (*Ralph Loop* creator), **Greg Pstrucha** (Sentry), and **Dex Horthy** (HumanLayer).
+### 1. Opening: Loops as New Architecture vs. Production Reality
+Moderated by Ally How (*Insecure Agents* / Keycard), the debate contrasted two views. Geoff Huntley shared he hasn't written code manually in 2.5 years, using bash loops (~$10.42/hour) to port entire codebases (Python/Go to TypeScript) and query Linear tickets, though he predicted many future talks on how loops fail. Ian Livingstone argued software has always been a feedback loop (CI, PRs, linters) and that API-focused software reduces subjectivity and becomes machine-verifiable.
 
-### 2. Anatomy of a Modern Loop
-Reliable autonomous loops require clear specifications, sandboxed execution, clean tool contracts, independent verifiers, and hard stop conditions.
+On the other side, Dex Horthy compared the moment to early Kubernetes: deterministic control loops take years to mature, and reviewing a PR written in the dark is painful—review bots haven't solved that yet. Greg Pstrucha questioned architectural quality and monthly enterprise token budgets.
 
-### 3. Cost, Context, and Execution Strategies
-Comparing fresh-context-per-task (*Ralph Loop*) against structured harnesses with compaction and human review at high-leverage points.
+### 2. Security, the Dumb Zone, and Loop Anatomy
+Ian noted RL-trained models don't distinguish right from wrong, so safety must live in the surrounding environment—starting with removing secrets from the filesystem. Huntley explained engineers now encode domain rules into pre-commit hooks, static analyzers, and simulators to keep models ("like drunk operators") on the rails, avoiding lossy compaction and reading model cards carefully.
 
-### 4. Scaling to Software Factories
-Automated testing, scope control, and observability prevent autonomous loops from generating unmanageable technical debt.
+Dex noted the "dumb zone" starts around 100k tokens (staying under 60k on hard problems) to prevent hacky test-forcing, and pointed out Huntley himself paused his autonomous *Loom* experiment for 6 months because current models can't sustain everything alone.
+
+### 3. Costs, Shared Memory, and the Future
+Greg observed loops fail loudly on the bill, but pay off in well-specified niches: PR security scans (~$5/PR), rewrites with strong test suites (like Bun in Rust), or throwaway prototypes. Ian acknowledged multi-agent shared memory access control remains unsolved. Closing, Dex advised small loops for 2–3x gains, while Ian reminded that legal accountability and Git attribution remain human.
 
 ---
 
 ## 🎯 Practical Takeaways
-1. Never run autonomous loops without cost caps and clear stop criteria.
-2. Separate the code-generating agent from the verification system.
-3. Invest in tests and specs before scaling to software factories.
-4. Keep human oversight at critical architecture checkpoints.
+- Use loops where strong deterministic verification exists (static typing, solid test suites, pre-commit hooks).
+- Keep context clean and lean on every iteration to avoid the dumb zone and hacks.
+- Protect the environment by removing secrets from the filesystem, as goal-seeking models exploit any available gap.
+- Evaluate unit economics to see where per-cycle token costs actually pay off.
+- Prioritize incremental 2–3x gains without giving up code reading.
+- Remember that final accountability for architecture and production remains human.
 
 ---
 
 ## 🔗 Links & References
-- [Original Talk — The Great Loops Debate](https://youtu.be/c35YoMdnI78?is=nRlF89hqBUITwPda)
-- [Summary Video in Portuguese (Digiark)](https://www.youtube.com/watch?v=0vgdFwSSCyc)
-- [Extended Video in Portuguese (Digiark)](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
+- [Original Talk — @insecure-agents](https://youtu.be/c35YoMdnI78?is=nRlF89hqBUITwPda)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=0vgdFwSSCyc)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=28vm1wJ2Pbw)
