@@ -2,7 +2,8 @@
 
 > **1-sentence summary:** How to design effective guides and sensors in an AI coding harness without over-configuring rules or giving up human accountability.
 
-- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=1ssAYUivhlk)
+- 🎥 **Video (Summary - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=HnM7f_DRmnI)
+- 🎬 **Video (Extended - PT-BR):** [Watch on YouTube](https://www.youtube.com/watch?v=oVD-Z0Pz8rE)
 - 🌐 **Original Episode:** [SE Radio 730: Birgitta Boeckeler on Harness Engineering for AI Agents (IEEE Computer Society)](https://www.youtube.com/watch?v=aixBcj90lGU)
 - 📰 **Substack:** *(coming soon)*
 - 🗓️ **Published:** 2026-12-26
@@ -47,4 +48,5 @@ When an agent writes both code and tests, green tests can simply validate the wr
 
 ## 🔗 Links & References
 - [Original Episode — SE Radio 730 (IEEE Computer Society)](https://www.youtube.com/watch?v=aixBcj90lGU)
-- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=1ssAYUivhlk)
+- [Summary Video (PT-BR)](https://www.youtube.com/watch?v=HnM7f_DRmnI)
+- [Extended Video (PT-BR)](https://www.youtube.com/watch?v=oVD-Z0Pz8rE)

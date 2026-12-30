@@ -2,7 +2,8 @@
 
 > **Resumo em 1 frase:** Como projetar guias e sensores eficazes em um *harness* de programação com IA sem cair em excesso de regras nem abrir mão da responsabilidade humana.
 
-- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=1ssAYUivhlk)
+- 🎥 **Vídeo (Resumo):** [Assistir no YouTube](https://www.youtube.com/watch?v=HnM7f_DRmnI)
+- 🎬 **Vídeo (Estendido):** [Assistir no YouTube](https://www.youtube.com/watch?v=oVD-Z0Pz8rE)
 - 🌐 **Palestra Original:** [SE Radio 730: Birgitta Boeckeler on Harness Engineering for AI Agents (IEEE Computer Society)](https://www.youtube.com/watch?v=aixBcj90lGU)
 - 📰 **Substack:** *(em breve)*
 - 🗓️ **Publicado em:** 2026-12-26
@@ -47,4 +48,5 @@ Quando o agente escreve o código e os testes ao mesmo tempo, testes verdes pode
 
 ## 🔗 Links e Referências
 - [Episódio Original — SE Radio 730 (IEEE Computer Society)](https://www.youtube.com/watch?v=aixBcj90lGU)
-- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=1ssAYUivhlk)
+- [Vídeo Resumo (PT-BR)](https://www.youtube.com/watch?v=HnM7f_DRmnI)
+- [Vídeo Estendido (PT-BR)](https://www.youtube.com/watch?v=oVD-Z0Pz8rE)

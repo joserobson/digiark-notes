@@ -11,6 +11,7 @@ As Tejas Kumar (IBM) demonstrated, splitting a 120-step task into isolated phase
 - [004 — Agent Loop Engineering](../../topics/004-agent-loop-engineering/README.en.md) — *Consolidation of Harness Engineering in 2026 ("the harness steers, the agents execute").*
 - [007 — Coding Agent Harness](../../topics/007-coding-agent-harness/README.en.md) — *Hands-on build of a full TypeScript harness from scratch by Tejas Kumar.*
 - [009 — Harness Engineering for AI Agents](../../topics/009-harness-engineering-se-radio-730/README.en.md) — *Birgitta Boeckeler structures harnesses into guides (preventive) and sensors (corrective).*
+- [010 — State of Play: AI Coding Assistants](../../topics/010-state-of-play-ai-coding-assistants/README.en.md) — *Distinction between computational and inferential tools in the harness.*
 
 ## 🔗 Related Concepts
 - [Context Engineering](../context-engineering/README.en.md)
