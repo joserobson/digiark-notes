@@ -4,7 +4,7 @@
 
 | Conceito | Resumo | Vídeos |
 | :--- | :--- | :--- |
-| [Agent Harness](./agent-harness/README.md) | Infraestrutura determinística ao redor do LLM (loop, ferramentas, guardrails e contexto) | [004](../topics/004-agent-loop-engineering/README.md), [007](../topics/007-coding-agent-harness/README.md), [009](../topics/009-harness-engineering-se-radio-730/README.md), [010](../topics/010-state-of-play-ai-coding-assistants/README.md) |
+| [Agent Harness](./agent-harness/README.md) | Infraestrutura determinística ao redor do LLM (loop, ferramentas, guardrails e contexto) | [004](../topics/004-agent-loop-engineering/README.md), [007](../topics/007-coding-agent-harness/README.md), [009](../topics/009-harness-engineering-se-radio-730/README.md), [010](../topics/010-state-of-play-ai-coding-assistants/README.md), [011](../topics/011-engineering-ai-agents-infoq/README.md) |
 | [Behavioral Code Analysis](./behavioral-code-analysis/README.md) | Análise de código baseada na evolução temporal (Git) e colaboração da equipe | [001](../topics/001-ai-friendly-code/README.md) |
 | [Code Health](./code-health/README.md) | Métrica de 1 a 10 que mede quão fácil é entender e manter um código (para humanos e IA) | [001](../topics/001-ai-friendly-code/README.md) |
 | [Context Engineering](./context-engineering/README.md) | Gerenciamento dinâmico de tudo que entra na janela de contexto de um LLM | [004](../topics/004-agent-loop-engineering/README.md), [006](../topics/006-no-vibes-allowed/README.md), [007](../topics/007-coding-agent-harness/README.md) |
